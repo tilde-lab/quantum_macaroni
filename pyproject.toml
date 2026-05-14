@@ -7,7 +7,7 @@ authors = [{name = "Anton Domnin", email = "a.v.daomnin@gmail.com"},]
 requires-python = ">=3.11"
 dependencies = [
     "ase>=3.28.0",
-    "lxml>=6.0.2",
+    "lxml>=6.1.0",
     "numba>=0.65.0",
     "numpy>=2.4.4",
     "scipy>=1.17.1",
